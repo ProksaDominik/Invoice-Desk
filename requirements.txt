@@ -1,0 +1,28 @@
+# Invoice Desk: exact versions it was tested with (Python 3.12, Windows 11, NVIDIA GPU with CUDA 12.9).
+# Install into its own environment, not the shared Python: PyTorch or TensorFlow in the same environment
+# ship other CUDA builds of the same DLLs and break PaddleOCR.
+#   python -m venv .venv
+#   .venv\Scripts\pip install -r requirements.txt
+# paddlepaddle-gpu comes from Paddle's own package index:
+--extra-index-url https://www.paddlepaddle.org.cn/packages/stable/cu129/
+
+# reading and extraction
+paddlepaddle-gpu==3.4.0
+paddleocr==3.7.0
+paddlex==3.7.2
+pypdfium2==5.14.0
+pillow==11.3.0
+numpy==2.3.5
+httpx==0.28.1
+
+# desktop window (Windows)
+pywebview==6.2.1
+pythonnet==3.2.1
+
+# Excel export and the accuracy test
+openpyxl==3.1.5
+pandas==3.0.6
+
+# optional: the notebook eval/explore.ipynb
+matplotlib==3.11.2
+ipykernel==7.4.0

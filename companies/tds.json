@@ -1,0 +1,21 @@
+{
+  "name": "TDS s.r.o.",
+  "aliases": ["TDS"],
+  "ico": "44828390",
+  "dic": "2022838653",
+  "ic_dph": "SK2022838653",
+  "ibans": [
+    "SK6275000000004027397608"
+  ],
+  "country": "SK",
+  "home_currency": "EUR",
+  "stamp_prefix": ["DF", "DPF", "DD", "zDF", "zDPF", "zDD"],
+  "job_pattern": "\\d{3}-\\d{5}|\\d{5}",
+  "online_checks": {
+    "registers": false,
+    "vies": false,
+    "exchange_rates": false
+  },
+  "credit_notes_negative": true,
+  "export_columns": []
+}

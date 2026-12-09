@@ -1,0 +1,21 @@
+{
+  "name": "TN servis s.r.o.",
+  "aliases": ["TN servis"],
+  "ico": "53400747",
+  "dic": "2121376191",
+  "ic_dph": "SK2121376191",
+  "ibans": [
+    "SK6175000000004028604015"
+  ],
+  "country": "SK",
+  "home_currency": "EUR",
+  "stamp_prefix": "DF",
+  "job_pattern": "",
+  "online_checks": {
+    "registers": false,
+    "vies": false,
+    "exchange_rates": false
+  },
+  "credit_notes_negative": true,
+  "export_columns": []
+}

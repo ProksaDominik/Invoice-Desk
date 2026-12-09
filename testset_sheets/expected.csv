@@ -1,0 +1,101 @@
+﻿file,direction,origin,doc_type,invoice_number,order_number,partner_name,supply_date,due_date,total_without_vat,vat_amount,total_amount,sheet_row
+DF1096-26.pdf,incoming,domestic,invoice,354/2026,,"DCA TECH, s.r.o.",2026-09-30,2026-10-14,400.0,92.0,492.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1098
+DF1023-26.pdf,incoming,domestic,invoice,6862470958,,"Messer Tatragas, spol. s r.o.",2026-09-15,2026-10-02,62.96,14.48,77.44,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1025
+Faktúra 20260400.pdf,outgoing,domestic,invoice,20260400,201-26002,"ZAJO Reality, s. r. o.",2026-07-13,2026-07-27,150.5,0.0,150.5,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 403
+Faktúra 20260276.pdf,outgoing,domestic,invoice,20260276,26097,"PRODOM plus, s.r.o.",2026-05-29,2026-06-15,6461.5,0.0,6461.5,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 279
+Faktúra 20260240.pdf,outgoing,domestic,invoice,20260240,25097,"STAFIS, s.r.o.",2026-05-15,2026-06-01,8986.56,0.0,8986.56,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 243
+Faktúra 20260258.pdf,outgoing,domestic,invoice,20260258,26028,XLSK Nábytok s.r.o.,2026-05-22,2026-06-25,539.0,0.0,539.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 261
+DF1001-26.pdf,incoming,domestic,invoice,2026087,,Dušan Macho,2026-08-31,2026-09-24,2000.0,0.0,2000.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1003
+Faktúra 20260362.pdf,outgoing,domestic,invoice,20260362,26071,"GRANDIAN, s.r.o.",2026-06-30,2026-08-01,20271.69,0.0,20271.69,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 365
+Faktúra 20260261.pdf,outgoing,domestic,invoice,20260261,26086,"Tatra banka, a.s.",2026-05-25,2026-06-25,609.45,0.0,609.45,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 264
+DD009 - SLOVKLIMA DEIMOS - rozpis.pdf,incoming,domestic,credit_note,20261006,,"SLOVKLIMA DEIMOS group, s.r.o.",2026-05-05,2026-06-04,-900.0,-207.0,-1107.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzem.dobropisy / row 11
+DF1002-26.pdf,incoming,domestic,invoice,2026086,,Dušan Macho,2026-08-31,2026-09-24,1000.0,0.0,1000.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1004
+DD0013 - TZB produkt.pdf,incoming,domestic,credit_note,DV-15/2026,,"TZB produkt, s.r.o.",2026-06-10,2026-07-10,-56.0,-12.88,-68.88,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzem.dobropisy / row 15
+Faktúra 20260021.pdf,outgoing,domestic,invoice,20260021,008-26002,Centrum sociálnych služieb - AVE,2026-01-22,2026-02-28,209.0,48.07,257.07,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 24
+Faktúra 20260175.pdf,outgoing,domestic,invoice,20260175,039-26001,Martin Roziak,2026-04-10,2026-04-27,1948.0,448.04,2396.04,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 178
+DF1012-26.pdf,incoming,domestic,invoice,5423902649,,Alza.sk s.r.o.,2026-09-14,2026-09-14,143.64,32.48,176.12,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1014
+DPF0021 - MSD Company.pdf,incoming,domestic,,2026910907,,"MSD Company, spol. s r.o.",2026-10-20,2026-10-20,,,223.72,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzem.preddavkové / row 23
+DF1029-26.pdf,incoming,domestic,invoice,001272487,,Systemair a.s.,2026-09-18,2026-10-19,2454.6,564.56,3019.16,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1031
+DF1207-26.pdf,incoming,domestic,invoice,26293,-,"AT konzulting, s.r.o.",2026-10-22,2026-11-14,1047.0,240.81,1287.81,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1209
+Faktúra 20260216.pdf,outgoing,domestic,invoice,20260216,103-26002,František Drocár,2026-05-06,2026-06-10,60.0,13.8,73.8,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 219
+Faktúra 20260247.pdf,outgoing,domestic,invoice,20260247,26020,XLSK Nábytok s.r.o.,2026-05-18,2026-06-19,945.0,0.0,945.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 250
+DPF0002 - Gumex.pdf,incoming,domestic,,811600044,-,"GUMEX SK, spol. s r.o.",2026-01-20,2026-01-20,,,217.18,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzem.preddavkové / row 4
+DF0776 - AGV Trade.pdf,incoming,domestic,invoice,2026026,-,"AGV Trade, s.r.o.",2026-06-30,2026-07-30,456.0,104.88,560.88,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 778
+DPF0024 - AspeN Eco.pdf,incoming,domestic,,ZAL2026037,,"AspeN Eco, s.r.o.",2026-10-27,2026-10-28,3739.07,859.98,4599.05,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzem.preddavkové / row 26
+DF1152-26.pdf,incoming,domestic,invoice,FA/226009745,,RITTAL s r.o.,2026-10-13,2026-12-13,2865.53,659.07,3524.6,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1155
+DF0978-26.pdf,incoming,domestic,invoice,1442797345,,Berner s.r.o.,2026-09-04,2026-10-04,152.25,35.02,187.27,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 980
+DPF0017 - DALAP.pdf,incoming,domestic,,260800842,,DALAP s.r.o.,2026-10-09,2026-10-09,,,642.1,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzem.preddavkové / row 19
+DF0971-26.pdf,incoming,domestic,invoice,2100004793,,Daikin Airconditioning Central Europe - Slovakia spol. s r.o.,2026-09-04,2026-10-19,4515.21,1038.5,5553.71,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 973
+DF1089-26.pdf,incoming,domestic,invoice,202609100,-,"ZIPA, s.r.o.",2026-09-29,2026-10-13,20.32,3.86,24.18,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1091
+DF0981-26.pdf,incoming,domestic,invoice,20260091,-,ADDM s. r. o.,2026-09-07,2026-10-07,550.0,126.5,676.5,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 983
+Faktúra 20260365.pdf,outgoing,domestic,invoice,20260365,182-26002,"RJ Group, s.r.o.",2026-07-01,2026-08-01,145.0,0.0,145.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 368
+Faktúra 20260045.pdf,outgoing,domestic,invoice,20260045,038-26002,STROJSPOL s.r.o.,2026-02-09,2026-03-11,169.0,38.87,207.87,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 48
+Faktúra 20260137.pdf,outgoing,domestic,invoice,20260137,26012,Lugera&Maklér spol. s r.o.,2026-03-26,2026-04-29,60.0,0.0,60.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 140
+DF1196-26.pdf,incoming,domestic,invoice,FV-1695/2026,,"TZB produkt, s.r.o.",2026-10-22,2026-11-22,89.6,20.61,110.21,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1198
+Faktura 20260357.pdf,outgoing,domestic,invoice,20260357,26110,"Continental Tires Slovakia, s.r.o.",2026-06-30,2026-08-31,158235.0,36394.05,194629.05,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 360
+Faktúra 20260299.pdf,outgoing,domestic,invoice,20260299,26079,Lugera&Maklér spol. s r.o.,2026-05-28,2026-07-05,26817.77,0.0,26817.77,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 302
+Faktúra 20260396.pdf,outgoing,domestic,invoice,20260396,26128,"TESS trenčín, a.s.",2026-07-07,2026-07-24,9072.41,0.0,9072.41,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 399
+Faktúra 20260070.pdf,outgoing,domestic,invoice,20260070,018-26001,WIMEX spol. s r.o.,2026-02-19,2026-03-11,1050.0,0.0,1050.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 73
+Faktúra 20260351.pdf,outgoing,domestic,invoice,20260351,,Železnice Slovenskej republiky,2026-06-26,2026-07-31,355.2,81.7,436.9,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 354
+Faktura 20260219.pdf,outgoing,domestic,invoice,20260219,114-26002,"Continental Tires Slovakia, s.r.o.",2026-05-11,2026-07-10,3566.0,820.18,4386.18,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 222
+DF1055-26.pdf,incoming,domestic,invoice,001272580,,Systemair a.s.,2026-09-23,2026-10-23,271.2,62.38,333.58,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1057
+DF0998-26.pdf,incoming,domestic,invoice,2601108233,,"UMAKOV Group, a. s.",2026-06-22,2026-06-23,1767.51,406.53,2174.04,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1000
+Faktúra 20260291.pdf,outgoing,domestic,invoice,20260291,26080,Viktor Kvaššay VK-SOK,2026-05-29,2026-07-04,9663.06,0.0,9663.06,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 294
+DF1113-26.pdf,incoming,domestic,invoice,001272818,,Systemair a.s.,2026-10-06,2026-11-05,249.6,57.41,307.01,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1115
+Faktúra 20260019.pdf,outgoing,domestic,invoice,20260019,011-26001,CS-MTRADE SK s.r.o.,2026-01-20,2026-02-12,2450.0,0.0,2450.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 22
+DF1088-26.pdf,incoming,domestic,invoice,2100005490,,Daikin Airconditioning Central Europe - Slovakia spol. s r.o.,2026-09-30,2026-11-14,71.58,16.46,88.04,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1090
+DF0974-26.pdf,incoming,domestic,invoice,FA260139,047-26001,"Viliam Králik - VIKRA, s.r.o.",2026-08-31,2026-10-30,424.6,0.0,424.6,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 975
+Faktúra 20260033.pdf,outgoing,domestic,invoice,20260033,25149,"MONOLIT Slovakia, s r.o.",2026-01-30,2026-03-04,6602.79,0.0,6602.79,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 36
+DF0802 - ELLANO (2).pdf,incoming,domestic,invoice,2260005970,-,ELLANO s.r.o.,2026-07-23,2026-08-06,31.42,7.24,38.66,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 804
+Faktura 20260200.pdf,outgoing,domestic,invoice,20260200,015-26001,"Continental Tires Slovakia, s.r.o.",2026-04-28,2026-07-03,496.2,114.13,610.33,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 203
+Faktúra 20260288.pdf,outgoing,domestic,invoice,20260288,029-26001,BIOMINERAL s.r.o.,2026-05-29,2026-06-18,615.0,0.0,615.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 291
+DF1214-26.pdf,incoming,domestic,invoice,2026101085,,SKYGRIP s.r.o.,2026-10-27,2026-11-27,167.97,38.63,206.6,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1217
+Faktúra 20260023.pdf,outgoing,domestic,invoice,20260023,002-26002,ELTIME in s.r.o.,2026-01-26,2026-02-28,882.3,0.0,882.3,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 26
+Faktura 20260348.pdf,outgoing,domestic,invoice,20260348,001-26001,"Continental Tires Slovakia, s.r.o.",2026-03-16,2026-05-18,3404.0,0.0,3404.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 351
+DF1006-26.pdf,incoming,domestic,invoice,001272373,,Systemair a.s.,2026-09-11,2026-10-12,1811.16,416.57,2227.73,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1008
+Faktúra 20260353.pdf,outgoing,domestic,invoice,20260353,167-26002,Michaela Burianová,2026-06-26,2026-07-22,80.85,18.6,99.45,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 356
+DF1179-26.pdf,incoming,domestic,invoice,20260051,-,GOLF TN s.r.o.,2026-10-05,2026-11-03,3000.0,690.0,3690.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1181
+DF1129-26.pdf,incoming,domestic,invoice,10260037,,IVTZ s.r.o.,2026-10-05,2026-10-19,150.0,0.0,150.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1131
+Faktúra 20260079.pdf,outgoing,domestic,invoice,20260079,25188,"IGAZ - PAPIER, spol. s r.o.",2026-02-27,2026-04-02,13112.0,0.0,13112.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 82
+Faktúra 20260152.pdf,outgoing,domestic,invoice,20260152,037-26001,"STAVEBNÁ KERAMIKA BN, s.r.o.",2026-03-31,2026-04-22,220.0,0.0,220.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 155
+Faktúra 20260256.pdf,outgoing,domestic,invoice,20260256,108-26002,"GRAND - HOTEL Trenčín, s.r.o.",2026-05-21,2026-06-25,1913.9,0.0,1913.9,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 259
+DF1206-26.pdf,incoming,domestic,invoice,26011698,,"Izol systém, s.r.o.",2026-10-23,2026-11-22,258.06,59.36,317.42,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1208
+DPF0025 - IMPORT KLIMA.pdf,incoming,domestic,,2608061,,IMPORT KLIMA s.r.o.,2026-10-27,2026-11-10,,,373.92,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzem.preddavkové / row 27
+DF1122-26.pdf,incoming,domestic,invoice,2620-01113,276-26002,ATREA SK s. r. o.,2026-10-05,2026-11-05,464.6,106.86,571.46,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1124
+DF1157-26.pdf,incoming,domestic,invoice,FVT26076,26122,YMATECH s.r.o.,2026-09-30,2026-11-12,4000.0,0.0,4000.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1152
+Faktúra 20260212.pdf,outgoing,domestic,invoice,20260212,26058,"XENEX, s.r.o.",2026-04-30,2026-07-10,104127.43,0.0,104127.43,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 215
+DF0990-26.pdf,incoming,domestic,invoice,001272318,,Systemair a.s.,2026-09-09,2026-10-09,1772.4,407.65,2180.05,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 992
+Faktúra 20260386.pdf,outgoing,domestic,invoice,20260386,099-26002,BCB a.s.,2026-07-08,2026-08-09,390.0,89.7,479.7,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 389
+DF1149-26.pdf,incoming,domestic,invoice,FVT42604448,,Klimamarket s.r.o.,2026-10-06,2026-11-03,2012.55,462.88,2475.43,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1151
+DF0986-26.pdf,incoming,domestic,invoice,001272296,,Systemair a.s.,2026-09-09,2026-10-09,2127.0,489.21,2616.21,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 988
+DF0959-26.pdf,incoming,domestic,invoice,FVT26065,26122,YMATECH s.r.o.,2026-08-31,2026-10-03,9000.0,0.0,9000.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 961
+Faktúra 20260304.pdf,outgoing,domestic,invoice,20260304,26107,Juraj Hájek,2026-06-05,2026-06-22,2446.78,562.76,3009.54,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 307
+Faktúra 20260367.pdf,outgoing,domestic,invoice,20260367,165-26002,Ing. Jozef Kucharčík,2026-07-01,2026-08-02,60.0,13.8,73.8,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 370
+Faktúra 20260391.pdf,outgoing,domestic,invoice,20260391,066-26001,"europeum - staff, s.r.o.",2026-06-30,2026-07-24,379.85,0.0,379.85,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 394
+Faktúra 20260228.pdf,outgoing,domestic,invoice,20260228,25138,B&I Company s.r.o.,2026-04-30,2026-06-28,16227.35,3732.29,19959.64,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 231
+DF1049-26.pdf,incoming,domestic,invoice,263372,,Ján Skovajsa - KLIMAT,2026-08-31,2026-10-15,39431.56,9069.26,48500.82,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1051
+DF0979-26.pdf,incoming,domestic,invoice,26011396,,"Izol systém, s.r.o.",2026-09-04,2026-10-04,342.0,78.66,420.66,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 981
+Faktúra 20260170.pdf,outgoing,domestic,invoice,20260170,063-26002,"Mikuš Diamonds, a.s.",2026-04-08,2026-05-10,702.52,0.0,702.52,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 173
+Faktúra 20260300.pdf,outgoing,domestic,invoice,20260300,145-26002,ALFA FOOD vzs s.r.o.,2026-06-04,2026-07-05,158.8,36.52,195.32,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 303
+Faktura 20260084.pdf,outgoing,domestic,invoice,20260084,041-26002,"Continental Tires Slovakia, s.r.o.",2026-03-05,2026-05-04,886.4,0.0,886.4,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 87
+Faktúra 20260149.pdf,outgoing,domestic,invoice,20260149,25186,"ZVS holding, a.s.",2026-03-31,2026-05-08,6771.6,1557.47,8329.07,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 152
+Faktúra 20260282.pdf,outgoing,domestic,invoice,20260282,136-26002,Klinická biochémia s.r.o.,2026-06-01,2026-07-03,126.0,28.98,154.98,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 285
+DF1056-26.pdf,incoming,domestic,invoice,FA/226009031,,RITTAL s r.o.,2026-09-23,2026-11-23,1162.06,267.27,1429.33,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1058
+DF0969-26.pdf,incoming,domestic,invoice,10265327,-,"JF, spol. s r.o.",2026-08-14,2026-09-03,1230.0,282.9,1512.9,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 971
+Faktura 20260083.pdf,outgoing,domestic,invoice,20260083,009-26002,"Continental Tires Slovakia, s.r.o.",2026-02-27,2026-05-04,115.5,0.0,115.5,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 86
+Faktura 20260181.pdf,outgoing,domestic,invoice,20260181,092-26002,"Continental Tires Slovakia, s.r.o.",2026-04-15,2026-06-16,557.7,0.0,557.7,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 184
+DF0972 - Zavažan.pdf,incoming,domestic,invoice,17/2026,,Andrej Zavažan,2026-08-31,2026-09-15,1305.0,0.0,1305.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 974
+DF0957-26.pdf,incoming,domestic,invoice,5423563956,,Alza.sk s.r.o.,2026-09-02,2026-09-02,93.4,37.17,130.57,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 959
+DF1039-26.pdf,incoming,domestic,invoice,FVT42604196,,Klimamarket s.r.o.,2026-09-18,2026-10-12,2042.7,469.82,2512.52,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1041
+Faktúra 20260036.pdf,outgoing,domestic,invoice,20260036,030-26002,ELTIME in s.r.o.,2026-02-03,2026-03-05,212.0,48.76,260.76,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 39
+DF0969 - JF.pdf,incoming,domestic,invoice,10265327,-,"JF, spol. s r.o.",2026-08-14,2026-09-03,1230.0,282.9,1512.9,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 971
+Faktúra 20260195.pdf,outgoing,domestic,invoice,20260195,26021,"MARCONET, s. r. o.",2026-04-23,2026-05-24,100.0,0.0,100.0,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 198
+DF1220-26.pdf,incoming,domestic,invoice,20265922,,"DTN group, s.r.o.",2026-10-29,2026-11-28,582.77,134.04,716.81,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1222
+DF0972-26.pdf,incoming,domestic,invoice,17/2026,,Andrej Zavažan,2026-08-31,2026-09-15,1305.0,0.0,1305.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 974
+Faktúra 20260094.pdf,outgoing,domestic,invoice,20260094,25183,nando s.r.o.,2026-02-27,2026-04-11,4917.36,0.0,4917.36,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 97
+DF0970-26.pdf,incoming,domestic,invoice,FV26094,227-26002,"KLEMENS, s.r.o.",2026-09-04,2026-10-04,1705.0,392.15,2097.15,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 972
+DF0960-26.pdf,incoming,domestic,invoice,4592581743,-,"SLOVNAFT, a.s.",2026-08-31,2026-09-24,2996.47,689.18,3685.65,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 962
+Faktúra 20260269.pdf,outgoing,domestic,invoice,20260269,26092,Ivan Benko,2026-05-28,2026-06-15,4310.24,991.36,5301.6,TDS s.r.o. - OF 2026.xlsx / Odoslané faktúry - tuzemské / row 272
+DPF0022 - ADDM.pdf,incoming,domestic,,Z920260001,-,ADDM s.r.o.,2026-10-20,2026-11-19,,,2618.06,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzem.preddavkové / row 24
+DF0995-26.pdf,incoming,domestic,invoice,202608,,Jakub Sliva - SlivaKlima,2026-08-31,2026-09-24,2340.0,0.0,2340.0,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 997
+DF1194-26.pdf,incoming,domestic,invoice,2620-01197,26219,ATREA SK s. r. o.,2026-10-19,2026-11-19,4980.8,1145.58,6126.38,TDS s.r.o. - DF 2026.xlsx / FA 2026-tuzemské / row 1196

@@ -1,0 +1,8 @@
+# real invoice data: never commit
+data/
+testset/
+eval/cache/
+eval/results/
+# Python
+__pycache__/
+.venv/

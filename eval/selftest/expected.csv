@@ -1,0 +1,5 @@
+﻿file,delivery_date,direction,doc_type,due_date,invoice_number,issue_date,partner_iban,partner_ic_dph,partner_ico,partner_name,supply_date,total_amount,total_without_vat,variable_symbol,vat_amount
+01_digital.pdf,01.11.2025,incoming,invoice,17.11.2025,2025104,03.11.2025,SK5911000000002912345678,SK2120000003,51234564,Alfa Testovacia s.r.o.,01.11.2025,1343.07,1091.93,2025104,251.14
+02_scan_two_rates.png,,incoming,invoice,29.10.2025,FV-2025/0457,15.10.2025,SK6109000000005012345671,SK2120000014,51234572,Beta Servis s.r.o.,14.10.2025,351.00,300.00,20250457,51.00
+03_sideways_no_vat.png,,incoming,invoice,19.09.2025,7/2025,05.09.2025,,,51234581,Gama Remeslá s.r.o.,04.09.2025,480.00,480.00,,0
+04_credit_note.png,,incoming,credit_note,04.12.2025,D2025/012,20.11.2025,,,51234564,Alfa Testovacia s.r.o.,20.11.2025,-123.00,-100.00,,-23.00

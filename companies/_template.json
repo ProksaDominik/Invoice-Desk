@@ -1,0 +1,20 @@
+{
+  "_comment": "Copy this file to <company>.json and fill it in. See README.md in this folder.",
+  "name": "Example s.r.o.",
+  "aliases": [],
+  "ico": "",
+  "dic": "",
+  "ic_dph": "",
+  "ibans": [],
+  "country": "SK",
+  "home_currency": "EUR",
+  "stamp_prefix": "",
+  "job_pattern": "",
+  "online_checks": {
+    "registers": false,
+    "vies": false,
+    "exchange_rates": false
+  },
+  "credit_notes_negative": true,
+  "export_columns": []
+}

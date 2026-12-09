@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Desk</title>
+<link rel="stylesheet" href="app.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="6" fill="var(--accent)"/><rect x="6.5" y="4.5" width="9.5" height="14" rx="1.6" fill="#fff"/><rect x="8.5" y="8" width="6" height="1.4" rx=".7" fill="var(--accent)"/><rect x="8.5" y="10.8" width="6" height="1.4" rx=".7" fill="var(--accent)"/><rect x="8.5" y="13.6" width="3.8" height="1.4" rx=".7" fill="var(--accent)"/><circle cx="16.6" cy="16.6" r="3.9" fill="#0ca30c" stroke="var(--accent)" stroke-width=".8"/><path d="M14.9 16.7l1.2 1.2 2.3-2.6" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <div class="brand-name">Invoice Desk</div>
+        <div class="brand-sub" id="company"></div>
+      </div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="sidebar-foot">
+      <div class="sys" id="sys"></div>
+      <div class="foot-row">
+        <div class="seg lang" id="lang" role="group"></div>
+        <button class="btn ghost icon-btn" id="theme-btn"></button>
+      </div>
+    </div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
