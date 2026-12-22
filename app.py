@@ -74,7 +74,9 @@ class Api:
                 "model": P.LLM_MODEL}
 
     def health(self):
-        return {**P.ollama_status(), "worker": self._worker.state, "current": self._worker.current,
+        if self._store.excel_error is not None:
+            self._store.sync_excel()
+        return {**P.ollama_status(), "excel_error": self._store.excel_error, "worker": self._worker.state, "current": self._worker.current,
                 "queued": self._worker.jobs.qsize()}
 
     def invoices(self):
@@ -191,6 +193,7 @@ def set_window_icon(window):
 def main():
     store = Store()
     store.recheck_all()  # apply the current checks and VAT rule to invoices imported by an older version
+    store.sync_excel()
     worker = Worker(store)
     api = Api(store, worker)
     make_icon()

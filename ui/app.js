@@ -169,6 +169,12 @@ function renderHealth() {
     else if (left) [dot, title, sub] = ['busy', t('h.processing', { n: left }), t('h.on_pc')];
     else [dot, title, sub] = ['good', t('h.ready'), t('h.on_pc')];
   }
+  if (h?.excel_error != null) {
+    dot = 'warn';
+    title = LANG === 'sk' ? 'Excel sa neaktualizoval' : 'Excel update failed';
+    sub = LANG === 'sk' ? 'Zavrite Faktury.xlsx' : 'Close Faktury.xlsx';
+  }
+  $('#sys').title = h?.excel_error || '';
   $('#sys').innerHTML = `<span class="dot ${dot}"></span><div class="ellipsis"><div class="sys-title ellipsis">${esc(title)}</div><div class="sys-sub ellipsis">${esc(sub)}</div></div>`;
 }
 const isDark = () => { const th = document.documentElement.dataset.theme; return th ? th === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };

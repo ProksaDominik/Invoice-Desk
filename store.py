@@ -42,6 +42,9 @@ def upgrade_note(n):
 class Store:
     def __init__(self, folder=DATA):
         self.folder = Path(folder)
+        self.excel_path = self.folder / "Faktury.xlsx"
+        self.excel_lock = threading.Lock()
+        self.excel_error = None
         self.files = self.folder / "files"
         self.files.mkdir(parents=True, exist_ok=True)
         self.lock = threading.Lock()  # the GUI and the worker thread share one connection
@@ -93,6 +96,8 @@ class Store:
         approved = now() if status == "approved" else None
         self._q("UPDATE invoices SET status=?, error=?, approved_at=?, updated_at=? WHERE id=?",
                 (status, error, approved, now(), inv_id))
+        if status != "processing":
+            self.sync_excel()
 
     def save_result(self, inv_id, doc, fields, notes, t_read, t_llm):
         old = self.get(inv_id)
@@ -107,15 +112,18 @@ class Store:
                  json.dumps(fields, ensure_ascii=False), json.dumps(notes, ensure_ascii=False),
                  json.dumps(warnings, ensure_ascii=False), doc["text"], json.dumps(doc["items"], ensure_ascii=False),
                  round(t_read, 2), round(t_llm, 2), now(), now(), inv_id))
+        self.sync_excel()
 
     def requeue(self, inv_id):
         self._q("UPDATE invoices SET status='queued', error=NULL, updated_at=? WHERE id=?", (now(), inv_id))
+        self.sync_excel()
 
     def delete(self, inv_id):
         rec = self.get(inv_id)
         if rec:
             self._q("DELETE FROM invoices WHERE id=?", (inv_id,))
             self.path(rec).unlink(missing_ok=True)
+            self.sync_excel()
 
     # ---------- reading ----------
 
@@ -171,6 +179,7 @@ class Store:
         warnings = self.evaluate(inv_id, fields, rec["text"] or "")
         self._q("UPDATE invoices SET fields=?, warnings=?, updated_at=? WHERE id=?",
                 (json.dumps(fields, ensure_ascii=False), json.dumps(warnings, ensure_ascii=False), now(), inv_id))
+        self.sync_excel()
         return self.get(inv_id)
 
     def evaluate(self, inv_id, fields, text):
@@ -281,7 +290,27 @@ class Store:
                 "incoming": totals["incoming"], "outgoing": totals["outgoing"], "monthly": months,
                 "top_in": top("incoming"), "top_out": top("outgoing")}
 
-    def export_xlsx(self, target, statuses=("approved",), lang="en", direction="incoming"):
+    def sync_excel(self):
+        """Rebuild the generated workbook atomically. Excel may lock it on Windows."""
+        from tempfile import TemporaryDirectory
+        from zipfile import ZipFile
+        with self.excel_lock:
+            try:
+                if self.excel_path.exists():
+                    with ZipFile(self.excel_path) as existing:
+                        if b"InvoiceDeskAutoExport" not in existing.read("docProps/core.xml"):
+                            raise ValueError("Faktury.xlsx already exists. Rename it before exporting.")
+                with TemporaryDirectory(dir=self.folder) as tmp:
+                    staged = Path(tmp) / self.excel_path.name
+                    self.export_xlsx(staged, ("review", "approved"), "sk", "all", detailed=True)
+                    os.replace(staged, self.excel_path)
+                self.excel_error = None
+            except Exception as exc:
+                # The database write already succeeded. Retry on the next health check.
+                self.excel_error = str(exc)
+                print("Excel:", exc)
+
+    def export_xlsx(self, target, statuses=("approved",), lang="en", direction="incoming", *, detailed=False):
         """Excel in the column layout of the sheet "tuzemské dodávateľské faktúry" (P.EXPORT_COLUMNS)."""
         from openpyxl import Workbook
         from openpyxl.styles import Alignment, Font, PatternFill
@@ -297,13 +326,21 @@ class Store:
         cols = [P.FIELD[k] if k else None for k in P.EXPORT_COLUMNS]
         header = lambda fd: (fd.get("sk_export") or fd["sk"]) if sk else (fd.get("export") or fd["label"])
         partner = {"outgoing": "Odberateľ" if sk else "Customer", "all": "Partner"}.get(direction)
+        if detailed:
+            wb.properties.identifier = "InvoiceDeskAutoExport"
+            cols = [{"key": "status", "sk": "Stav"}, {"key": "filename", "sk": "Súbor"}, *P.FIELDS]
+            header = lambda fd: fd["sk"]
         ws.append([partner if fd and fd["key"] == "partner_name" and partner else header(fd) if fd else None
                    for fd in cols])
-        for rec in recs:
+        for row_idx, rec in enumerate(recs, 2):
             line = []
             for fd in cols:
                 v = rec["fields"].get(fd["key"]) if fd else None
-                if fd and fd["key"] in P.AMOUNT_KEYS and rec["fields"].get("home_" + fd["key"]) is not None:
+                if detailed and fd["key"] == "status":
+                    v = "Schválená" if rec["status"] == "approved" else "Na kontrolu"
+                elif detailed and fd["key"] == "filename":
+                    v = rec["filename"]
+                elif not detailed and fd and fd["key"] in P.AMOUNT_KEYS and rec["fields"].get("home_" + fd["key"]) is not None:
                     v = rec["fields"]["home_" + fd["key"]]  # foreign currency: the sheet is kept in the home currency
                 if fd and fd.get("type") == "date" and isinstance(v, str) and len(v) == 10:
                     try:
@@ -312,6 +349,11 @@ class Store:
                         pass
                 line.append(v)
             ws.append(line)
+            # Treat extracted text literally, even if it starts with "=".
+            for col_idx in range(1, len(line) + 1):
+                cell = ws.cell(row_idx, col_idx)
+                if cell.data_type in ("f", "e"):
+                    cell.data_type = "s"
         head = PatternFill("solid", fgColor="C9A3BD")  # the mauve header of the original sheet
         for i, fd in enumerate(cols, start=1):
             cell = ws.cell(1, i)
